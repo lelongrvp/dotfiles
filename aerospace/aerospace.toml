@@ -2,7 +2,7 @@ config-version = 2
 
 start-at-login = true
 after-login-command = []
-after-startup-command = []
+after-startup-command = ['exec-and-forget borders style=round width=5.0 active_color=0xfffe8019 inactive_color=0xff504945']
 
 enable-normalization-flatten-containers = true
 enable-normalization-opposite-orientation-for-nested-containers = true
@@ -10,6 +10,8 @@ accordion-padding = 30
 default-root-container-layout = 'tiles'
 default-root-container-orientation = 'auto'
 automatically-unhide-macos-hidden-apps = false
+on-focus-changed = ['move-mouse window-lazy-center']
+on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
 
 [key-mapping]
 preset = 'qwerty'
@@ -59,10 +61,24 @@ cmd-ctrl-shift-f = 'layout floating tiling'
 cmd-ctrl-minus = 'resize smart -50'
 cmd-ctrl-equal = 'resize smart +50'
 cmd-ctrl-r = 'reload-config'
+cmd-ctrl-period = 'focus-monitor --wrap-around next'
+cmd-ctrl-shift-period = 'move-workspace-to-monitor --wrap-around next'
+cmd-ctrl-w = 'close'
+cmd-ctrl-shift-w = 'move-node-to-monitor --wrap-around next'
+
+[workspace-to-monitor-force-assignment]
+T = 'main'
+E = 'main'
+A = 'main'
+G = 'main'
+B = 'secondary'
+M = 'secondary'
+N = 'secondary'
+X = 'secondary'
 
 [[on-window-detected]]
 if.app-id = 'org.alacritty'
-run = 'move-node-to-workspace T'
+run = ['move-node-to-workspace T', 'layout accordion']
 
 [[on-window-detected]]
 if.app-id = 'org.mozilla.firefox'
@@ -159,6 +175,34 @@ run = 'move-node-to-workspace G'
 [[on-window-detected]]
 if.app-id = 'tv.plex.desktop'
 run = 'move-node-to-workspace X'
+
+[[on-window-detected]]
+if.app-id = 'com.lelongrvp.soulpress'
+run = 'move-node-to-workspace X'
+
+[[on-window-detected]]
+if.app-id = 'com.orama-interactive.pixelorama'
+run = 'move-node-to-workspace X'
+
+[[on-window-detected]]
+if.app-id = 'org.mapeditor.Tiled'
+run = 'move-node-to-workspace X'
+
+[[on-window-detected]]
+if.app-id = 'libresprite.libresprite.github'
+run = 'move-node-to-workspace X'
+
+[[on-window-detected]]
+if.app-id = 'com.Plogue.sforzando'
+run = 'move-node-to-workspace X'
+
+[[on-window-detected]]
+if.app-id = 'io.tldv.desktop'
+run = 'move-node-to-workspace M'
+
+[[on-window-detected]]
+if.app-id = 'com.tracktion.DownloadManager'
+run = 'layout floating'
 
 [[on-window-detected]]
 if.app-id = 'com.obsproject.obs-studio'
