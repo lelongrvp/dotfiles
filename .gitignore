@@ -35,3 +35,6 @@ beets/*.db-*
 
 # Symlink into the soulpress project, meaningless outside this machine
 beets/config.yaml
+
+CLAUDE.local.md
+.claude/
