@@ -6,6 +6,7 @@ htop/
 
 # Reproducible plugin clones - re-fetched by _zplugin_load in zsh/plugins.zsh
 zsh/plugins/
+zsh/completions/
 
 # Machine-only state
 zsh/.zsh_sessions/

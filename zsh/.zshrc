@@ -62,6 +62,8 @@ eval "$(zoxide init zsh)"
 # Completion
 # =========================================================
 
+fpath=("$ZDOTDIR/completions" $fpath)
+
 # Load completion system
 autoload -Uz compinit
 
