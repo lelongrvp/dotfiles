@@ -39,3 +39,10 @@ beets/config.yaml
 
 CLAUDE.local.md
 .claude/
+
+herdr-app/*
+!herdr-app/themes/
+!herdr-app/settings.json
+!herdr-app/AGENTS.local.md
+herdr-app/themes/atom-one-dark.json
+herdr-app/themes/win98.json
