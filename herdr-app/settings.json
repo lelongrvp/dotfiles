@@ -3,6 +3,9 @@
   "sounds": {
     "enabled": true
   },
+  "font": "Hack Nerd Font Mono",
+  "font_size": 14,
+  "option_as_alt": "on",
   "font_ligatures": false,
   "terminal_line_height": 1,
   "terminal_cell_width": 1,
