@@ -11,7 +11,6 @@ The repository root **is** `~/.config`.
 | `zsh/` | zsh | starship prompt, zoxide, fzf, fzf-tab, vi-mode, fast-syntax-highlighting |
 | `herdr-app/` | [Herdr](https://herdr.dev) | Gruvbox dark hard theme, Hack Nerd Font, Option as Alt |
 | `tmux/` | tmux 3.8 | true colour, OSC 52, vi copy mode, `focus-events` on |
-| `iterm2/` | iTerm2 | exported preferences (`com.googlecode.iterm2.plist`) |
 
 ## Install
 
@@ -42,7 +41,6 @@ Deliberately ignored, because they hold credentials or machine-specific paths:
 - `music-get/env` — local API key.
 - `zsh/.zsh_history`, `zsh/.zsh_sessions/`, `zsh/plugins/` — history, sessions and
   plugin clones that `zsh/plugins.zsh` recreates on demand.
-- `iterm2/AppSupport` — a symlink into `~/Library`, meaningless on another machine.
 
 `zsh/claude.zsh` sources `~/.claude/secrets.env` when it exists and defines
 nothing itself, so no secrets live here.

@@ -1,7 +1,6 @@
 # Personal / sensitive - never track
 zsh/.zsh_history
 qBittorrent/
-iterm2/sockets/
 htop/
 
 # Reproducible plugin clones - re-fetched by _zplugin_load in zsh/plugins.zsh
@@ -12,7 +11,6 @@ zsh/completions/
 zsh/.zsh_sessions/
 zsh/.zshrc.bak*
 .DS_Store
-iterm2/AppSupport
 
 # Credential-bearing tool state. gh/hosts.yml holds an OAuth token and
 # rclone/rclone.conf holds B2 keys, so none of these belong in a public repo.
@@ -46,3 +44,7 @@ herdr-app/*
 !herdr-app/AGENTS.local.md
 herdr-app/themes/atom-one-dark.json
 herdr-app/themes/win98.json
+beets/config.local.yaml
+beets/state.pickle
+btop/
+crossnote/
