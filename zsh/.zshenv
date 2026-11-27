@@ -5,6 +5,7 @@ export XDG_STATE_HOME="${XDG_STATE_HOME:-$HOME/.local/state}"
 
 export EDITOR="nvim"
 export VISUAL="nvim"
+export GPG_TTY="$TTY"
 export PAGER="bat"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 
