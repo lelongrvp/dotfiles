@@ -9,7 +9,7 @@ The repository root **is** `~/.config`.
 | --- | --- | --- |
 | `nvim/` | [Neovim](https://neovim.io) 0.12 | LazyVim v8, 17 extras, LSP via Mason, blink.cmp |
 | `zsh/` | zsh | starship prompt, zoxide, fzf, fzf-tab, vi-mode, fast-syntax-highlighting |
-| `alacritty/` | [Alacritty](https://alacritty.org) | Gruvbox colours, Hack Nerd Font, OSC 52, Ctrl+Shift+U URL hints |
+| `herdr-app/` | [Herdr](https://herdr.dev) | Gruvbox dark hard theme, Hack Nerd Font, Option as Alt |
 | `tmux/` | tmux 3.8 | true colour, OSC 52, vi copy mode, `focus-events` on |
 | `iterm2/` | iTerm2 | exported preferences (`com.googlecode.iterm2.plist`) |
 
@@ -26,7 +26,7 @@ Homebrew packages these configs assume:
 
 ```bash
 brew install neovim git ripgrep fd bat eza zoxide fzf starship tmux lazygit git-delta
-brew install --cask alacritty font-hack-nerd-font
+brew install --cask herdr-app font-hack-nerd-font
 ```
 
 Then start Neovim once. LazyVim bootstraps lazy.nvim, installs the plugins in
@@ -83,7 +83,7 @@ sources them after `compinit`, which is why the load order in `.zshrc` matters.
 
 `focus-events on` is not cosmetic: Neovim's `FocusGained` autocmd runs
 `checktime` to reload files changed on disk, and tmux swallows that event
-without it. `set-clipboard on` plus Alacritty's `osc52 = "OnlyCopy"` keeps
+without it. `set-clipboard on` keeps
 copying to the macOS clipboard working across panes.
 
 ## License
